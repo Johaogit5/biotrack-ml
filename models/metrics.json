@@ -1,0 +1,268 @@
+{
+  "registros": 2887,
+  "especies": {
+    "Águila Harpía": 1200,
+    "Quetzal Resplandeciente": 1200,
+    "Tortuga Carey": 272,
+    "Rana Dorada": 111,
+    "Guacamaya Verde": 42,
+    "Jaguar": 26,
+    "Manatí Antillano": 19,
+    "Tapir Centroamericano": 17
+  },
+  "features": [
+    "lat",
+    "lon",
+    "mes_sin",
+    "mes_cos",
+    "year"
+  ],
+  "clasificacion": {
+    "validacion_cruzada": {
+      "baseline_clase_mayoritaria": {
+        "f1_macro_media": 0.073,
+        "f1_macro_std": 0.0
+      },
+      "regresion_logistica": {
+        "f1_macro_media": 0.602,
+        "f1_macro_std": 0.011
+      },
+      "random_forest": {
+        "f1_macro_media": 0.671,
+        "f1_macro_std": 0.033
+      }
+    },
+    "test": {
+      "modelo": "random_forest",
+      "accuracy": 0.939,
+      "f1_macro": 0.686,
+      "f1_ponderado": 0.948,
+      "etiquetas": [
+        "Guacamaya Verde",
+        "Jaguar",
+        "Manatí Antillano",
+        "Quetzal Resplandeciente",
+        "Rana Dorada",
+        "Tapir Centroamericano",
+        "Tortuga Carey",
+        "Águila Harpía"
+      ],
+      "matriz_confusion": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          240,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          22,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          0,
+          1,
+          47,
+          2
+        ],
+        [
+          10,
+          6,
+          0,
+          0,
+          0,
+          1,
+          1,
+          222
+        ]
+      ],
+      "reporte": {
+        "Guacamaya Verde": {
+          "precision": 0.25,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.32,
+          "support": 9.0
+        },
+        "Jaguar": {
+          "precision": 0.2857142857142857,
+          "recall": 0.8,
+          "f1-score": 0.42105263157894735,
+          "support": 5.0
+        },
+        "Manatí Antillano": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 4.0
+        },
+        "Quetzal Resplandeciente": {
+          "precision": 0.995850622406639,
+          "recall": 1.0,
+          "f1-score": 0.997920997920998,
+          "support": 240.0
+        },
+        "Rana Dorada": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 22.0
+        },
+        "Tapir Centroamericano": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "Tortuga Carey": {
+          "precision": 0.9791666666666666,
+          "recall": 0.8545454545454545,
+          "f1-score": 0.912621359223301,
+          "support": 55.0
+        },
+        "Águila Harpía": {
+          "precision": 0.9736842105263158,
+          "recall": 0.925,
+          "f1-score": 0.9487179487179487,
+          "support": 240.0
+        },
+        "accuracy": 0.9394463667820069,
+        "macro avg": {
+          "precision": 0.6605519731642384,
+          "recall": 0.7529987373737373,
+          "f1-score": 0.6861502282912605,
+          "support": 578.0
+        },
+        "weighted avg": {
+          "precision": 0.9609361557078673,
+          "recall": 0.9394463667820069,
+          "f1-score": 0.9479729077233202,
+          "support": 578.0
+        }
+      }
+    },
+    "n_train": 2309,
+    "n_test": 578
+  },
+  "clustering": {
+    "silhouette_por_k": {
+      "3": 0.768,
+      "4": 0.768,
+      "5": 0.79,
+      "6": 0.804,
+      "7": 0.811,
+      "8": 0.772
+    },
+    "k_elegido": 7,
+    "zonas": [
+      {
+        "zona": 0,
+        "registros": 126,
+        "centro_lat": 8.692,
+        "centro_lon": -80.135,
+        "especie_principal": "Rana Dorada",
+        "especies_distintas": 6
+      },
+      {
+        "zona": 1,
+        "registros": 261,
+        "centro_lat": 7.654,
+        "centro_lon": -81.601,
+        "especie_principal": "Tortuga Carey",
+        "especies_distintas": 4
+      },
+      {
+        "zona": 2,
+        "registros": 840,
+        "centro_lat": 8.077,
+        "centro_lon": -77.777,
+        "especie_principal": "Águila Harpía",
+        "especies_distintas": 5
+      },
+      {
+        "zona": 3,
+        "registros": 1203,
+        "centro_lat": 8.853,
+        "centro_lon": -82.561,
+        "especie_principal": "Quetzal Resplandeciente",
+        "especies_distintas": 4
+      },
+      {
+        "zona": 4,
+        "registros": 26,
+        "centro_lat": 9.43,
+        "centro_lon": -82.41,
+        "especie_principal": "Manatí Antillano",
+        "especies_distintas": 6
+      },
+      {
+        "zona": 5,
+        "registros": 344,
+        "centro_lat": 8.523,
+        "centro_lon": -77.872,
+        "especie_principal": "Águila Harpía",
+        "especies_distintas": 5
+      },
+      {
+        "zona": 6,
+        "registros": 87,
+        "centro_lat": 9.23,
+        "centro_lon": -79.416,
+        "especie_principal": "Águila Harpía",
+        "especies_distintas": 6
+      }
+    ]
+  }
+}
